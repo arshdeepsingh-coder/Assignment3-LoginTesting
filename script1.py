@@ -11,6 +11,7 @@ users = {
 
 
 @app.route('/', methods=['GET', 'POST'])
+# Assignment 3: Black-box testing verification
 def login():
     error = ''
     if request.method == 'POST':
