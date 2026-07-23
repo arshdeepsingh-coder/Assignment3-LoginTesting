@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container dashboard">
+
+<h1>Welcome!</h1>
+
+<p>
+
+Logged in as
+
+<b>{{ user }}</b>
+
+</p>
+
+<a href="/logout" class="logout">
+
+Logout
+
+</a>
+
+</div>
+
+</body>
+
+</html>
